@@ -1,0 +1,34 @@
+/* Attribution: Google search AI Overview. Query: How to make text that turns into input box on click html css*/
+/* Container styling */
+.click-to-edit {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Hide the toggle checkbox entirely */
+.toggle-trigger {
+    display: none;
+}
+
+/* Default state: Show the text, hide the input box */
+.text-view {
+    display: inline-block;
+    cursor: pointer;
+    padding: 5px;
+    border-bottom: 1px dashed #666; /* Visual cue that it's editable */
+}
+
+.input-view {
+    display: none;
+    padding: 5px;
+    font-size: 16px;
+}
+
+/* Active state: When checkbox is clicked, swap visibility */
+.toggle-trigger:checked ~ .text-view {
+    display: none;
+}
+
+.toggle-trigger:checked ~ .input-view {
+    display: inline-block;
+}
